@@ -147,6 +147,43 @@
 
       </section>
 
+      <!--Seccion para selecionar los productos-->
+      <div class="category-bar" role="tablist" aria-label="Categorías de productos">
+        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+          <i class="fa-solid fa-heart" aria-hidden="true"></i> Todos
+        </button>
+
+        <button class="category-pill" type="button" data-category="sueteres" role="tab" aria-selected="false">
+          <i class="fa-solid fa-vest" aria-hidden="true"></i> Sueteres
+        </button>
+
+        <button class="category-pill" type="button" data-category="blusas" role="tab" aria-selected="false">
+          <i class="fa-solid fa-shirt" aria-hidden="true"></i> Blusas
+        </button>
+
+        <button class="category-pill" type="button" data-category="extras" role="tab" aria-selected="false">
+          <i class="fa-solid fa-star" aria-hidden="true"></i> Conguntos &amp; Extras
+        </button>
+      </div>
+
+      <!--Seccion para el carrito de compras-->
+
+
+      <!--Seccion para las promociones, oferta o noticias-->
+      <section id="contacto" class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>¡PROMOCIONES DEL MES!</h2>
+          <p>Ven con tus amigas a ver los nuevos diseños de ropa los jueves con descuento del 40.</p>
+        </div>
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <button class="btn-promo" type="submit">Pedir informacion</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+    </section>
+
 
 </main>
 
