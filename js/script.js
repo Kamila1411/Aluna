@@ -161,8 +161,6 @@ videoCards.forEach((card) => {
   });
 
 
-
-
   // En celular/tablet: el botón permite iniciar y pausar el video con un toque.
   if (toggleButton) {
     toggleButton.addEventListener('click', () => {
@@ -177,8 +175,6 @@ videoCards.forEach((card) => {
   }
 
 
-
-
   // Si el video termina por alguna razón, sincroniza el control.
   video.addEventListener('pause', () => {
     if (video.currentTime > 0 && !hoverAvailable.matches) {
@@ -187,3 +183,79 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+//Los productos de aluna//
+const productos = [
+    {
+      id: 1,
+      nombre: "sueteres",
+      categoria: "sueteres",
+      image:"img/producto1.jpg",
+      etiqueta: "sueteres",
+      descripcion: "Lindos sueteres para el frio .",
+      precio: 200
+    },
+    {
+      id: 2,
+      nombre: "extras",
+      categoria: "extras",
+      image:"img/producto2.jpg",
+      etiqueta: "extras",
+      descripcion: "Conjunto para tu dia ",
+      precio: 185
+    },
+    {
+      id: 3,
+      nombre: "blusas",
+      categoria: "blusas",
+      image:"img/producto3.jpg",
+      etiqueta: "blusas",
+      descripcion: "Blusa cafe de tu estilo",
+      precio: 115
+    },
+    {
+      id: 4,
+      nombre: "sueteres",
+      categoria: "sueteres",
+      image:"img/producto4.jpg",
+      etiqueta: "sueteres",
+      descripcion: "Chamarra calientita, bonita",
+      precio: 130
+    },
+    {
+      id: 5,
+      nombre: "sueteres",
+      categoria: "sueteres",
+      image:"img/producto5.jpg",
+      etiqueta: "sueteres",
+      descripcion: "Chamarra de color negro, abrigadora",
+      precio: 200
+    },
+    {
+      id: 6,
+      nombre: "extras",
+      categoria: "extras",
+      image:"img/producto6.jpg",
+      etiqueta: "extras",
+      descripcion: "Chamarra.",
+      precio: 75
+    },
+    {
+      id: 7,
+      nombre: "sueteres",
+      categoria: "sueteres",
+      image:"img/producto7.jpg",
+      etiqueta: "sueteres",
+      descripcion: "Pantalones.",
+      precio: 100
+    },
+    {
+      id: 8,
+      nombre: "sueteres",
+      categoria: "sueteres",
+      image:"img/producto8.jpg",
+      etiqueta: "sueteres",
+      descripcion: "Sueter gris calientito.",
+      precio: 85
+    }
+  ];
