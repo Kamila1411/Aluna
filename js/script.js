@@ -197,11 +197,11 @@ const productos = [
     },
     {
       id: 2,
-      nombre: "extras",
-      categoria: "extras",
+      nombre: "blusas",
+      categoria: "blusas",
       image:"img/producto2.jpg",
-      etiqueta: "extras",
-      descripcion: "Conjunto para tu dia ",
+      etiqueta: "blusas",
+      descripcion: "Conjunto para tu dia.",
       precio: 300
     },
     {
